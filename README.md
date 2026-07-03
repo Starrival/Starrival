@@ -15,7 +15,7 @@ One of my biggest strengths is my ability to adapt quickly. I enjoy learning new
 
 ---
 
-## About Me
+## About Me :
 
 * I love reading novels.
 * My favorite novel is *Omniscient Reader's Viewpoint*. I would easily rate it **10/10**.
