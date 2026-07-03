@@ -6,7 +6,7 @@ One of my biggest strengths is my ability to adapt quickly. I enjoy learning new
 
 ---
 
-## Currently Learning
+## Currently Learning :
 
 * Python
 * SQL
