@@ -1,5 +1,5 @@
 # Hi, I'm [Kunal](https://www.instagram.com/_notso.kunal/)
-[Linkedin](www.linkedin.com/in/neverrival)
+[Linkedin](https://www.linkedin.com/in/neverrival)
 
 I'm an engineering student with a strong interest in **Data Science**. I enjoy learning by building projects that solve real problems and help me improve my skills. Every project teaches me something new, and I'm always looking for ways to grow as a developer and problem solver.
 
